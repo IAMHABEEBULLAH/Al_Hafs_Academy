@@ -31,7 +31,7 @@ function App() {
     <header className="header">
       <div className="container nav-wrap">
         <a className="brand" href="#home" onClick={closeMenu}>
-          <div className="brand-mark"><BookOpen size={25}/><i>AH</i></div>
+          <div className="brand-mark"> <img src="/images/school-logo.png" alt="Al-Hafs Academy Logo" /></div>
           <div><strong>AL-HAFS <em>ACADEMY</em></strong><small>KNOWLEDGE • CHARACTER • EXCELLENCE</small></div>
         </a>
         <button className="menu-toggle" aria-label="Toggle menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X/> : <Menu/>}</button>
